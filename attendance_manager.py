@@ -8,7 +8,7 @@ try:
     mydb = mysql.connector.connect(
         host="db4free.net",
         user="codebot",
-        password="1601Mybday",
+        password="",
         database="codebot"
     )
     cur = mydb.cursor()
